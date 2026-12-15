@@ -1,0 +1,3 @@
+imagenet:
+  _target_: fusion_bench.dataset.imagenet.load_imagenet_val
+  root: ${oc.env:SAFE_DATA_ROOT,data}/ImageNet/val

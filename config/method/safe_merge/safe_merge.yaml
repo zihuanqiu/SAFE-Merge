@@ -1,0 +1,22 @@
+_target_: fusion_bench.method.safe_merge.safe_merge.SAFEMerge
+shuffle_order: true
+seed: 42
+save_on_every_step: false
+evaluate_on_every_step: true
+lora_layer:
+  - attn
+  - fc1
+lr: 1e-3
+max_steps: 50
+lora_r: 64
+grad_r: 8
+null_r: 128
+patch_keep_ratio: 0.3
+mask_mode: risk
+alpha: 0.0
+gamma: 1.0
+beta: 1.0
+eta: 0.0
+decoration_scale: 1.0
+lambda_new_weight: 0.8
+lambda_reg: 0.1

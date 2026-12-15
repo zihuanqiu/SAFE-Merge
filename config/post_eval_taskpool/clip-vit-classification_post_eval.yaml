@@ -1,0 +1,8 @@
+defaults:
+  - /taskpool/CLIPVisionModelTaskPool/_template@_here_
+  - /dataset/image_classification/test@test_datasets:
+      - imagenet
+      - imagenet_r
+      - objectnet
+
+base_model: openai/clip-vit-base-patch32

@@ -1,0 +1,3 @@
+objectnet:
+  _target_: fusion_bench.dataset.objectnet.load_objectnet
+  root: ${oc.env:SAFE_DATA_ROOT,data}/objectnet-1.0
